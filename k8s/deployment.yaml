@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: app-web
-  namespace: app-dta
+  namespace: app-prd
 spec:
   replicas: 2
   selector:

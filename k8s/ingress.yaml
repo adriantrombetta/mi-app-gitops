@@ -2,7 +2,7 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: app-web-ingress
-  namespace: app-dta
+  namespace: app-prd
   annotations:
     kubernetes.io/ingress.class: alb
     alb.ingress.kubernetes.io/group.name: randstad-public-alb
@@ -13,7 +13,7 @@ spec:
   rules:
     - http:
         paths:
-          - path: /dta
+          - path: /prd
             pathType: Prefix
             backend:
               service:

@@ -2,20 +2,20 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: app-web-content
-  namespace: app-dta
+  namespace: app-prd
 data:
   index.html: |
     <!DOCTYPE html>
     <html>
     <head>
-        <title>App - DTA</title>
+        <title>App - PRD</title>
         <style>
-            body { font-family: sans-serif; background: #e6f7ff; text-align: center; padding-top: 100px; }
-            h1 { color: #0050b3; }
+            body { font-family: sans-serif; background: #f6ffed; text-align: center; padding-top: 100px; }
+            h1 { color: #389e0d; }
         </style>
     </head>
     <body>
-        <h1>Bienvenido al Ambiente DTA (Desarrollo & Testing)</h1>
-        <p>Desplegado automáticamente por <b>ArgoCD</b> desde la rama <b>dta</b>.</p>
+        <h1>Bienvenido al Ambiente PRD (Producción)</h1>
+        <p>Desplegado automáticamente por <b>ArgoCD</b> desde la rama <b>prd</b>.</p>
     </body>
     </html>
